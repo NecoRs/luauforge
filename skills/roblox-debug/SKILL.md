@@ -17,7 +17,7 @@ Goal: fix the cause permanently with the smallest safe change, and leave everyth
 6. **Look for the same mistake** elsewhere in the code you can see.
 7. **Give steps to confirm** the fix, including the case that failed.
 
-Check any engine API involved against the current docs. A member that was renamed, deprecated or changed is a common cause. The `roblox-engineer` skill has a checking script and dated notes.
+Check any engine API involved against the current docs. A member that was renamed, deprecated or changed is a common cause. The `roblox-engineer` skill has the steps for checking an API and dated notes.
 
 ## Where Roblox bugs usually hide
 

@@ -20,7 +20,7 @@ Setting `AuthorityMode = Server` sets the other five.
 
 1. Core simulation lives in a ModuleScript initialized on **both** sides, inside `RunService:BindToSimulation()`.
 2. Inside that callback, use only members with the **Simulation Access** label.
-3. Input comes from the Input Action System only, never `UserInputService.InputBegan`. The `InputContext` must be a descendant of the `Player`: clone it there from the server.
+3. Input comes from the Input Action System only, never `UserInputService.InputBegan`. The `InputContext` must be a descendant of the `Player`: copy it there from the server.
 4. Synchronized custom state goes in **attributes**, written only inside the callback for predicted instances. Limits: first 64 attributes, names and string values up to 50 characters.
 5. Time comes from `time()`. `os.clock()`, `os.time()` and `tick()` do not roll back.
 6. `Destroy()` and re-parenting throw inside the callback. Set an attribute there and remove the instance outside, for example in `PostSimulation` on the server.

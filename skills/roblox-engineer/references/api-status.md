@@ -22,7 +22,7 @@ DevForum links are `https://devforum.roblox.com/t/<number>`.
 | `Player:LoadCharacter` | `LoadCharacterAsync` | Old one deprecated |
 | `BadgeService:CheckUserBadgesAsync` | `GetUserBadgesAsync` | Deprecated in 751, December 2026 |
 | `ProcessReceipt` in new code | `BindReceiptHandler` | Both work; a bound handler wins |
-| `Roblox/studio-rust-mcp-server` | MCP server built into Studio | Old one no longer developed |
+| The separate open-source Studio MCP server | The MCP server built into Studio | Old one no longer developed |
 | Per-server data store budgets | Per-experience budgets | Live 2026-07-29 (4739240) |
 | Hand-written buffer encoders | `SerializationService:SerializeValue` | Released December 2026 (5035493) |
 
@@ -31,7 +31,7 @@ DevForum links are `https://devforum.roblox.com/t/<number>`.
 - **Server Authority** - 2026-07-09 (4727993); less input latency and a client visualizer on 2026-12-16 (5035614). Details in `server-authority.md`.
 - **New type solver** - general release announced 2025-11-20 (4084991). Strict-mode scripts opt in with `Workspace.UseNewLuauTypeSolver`. The announcement keeps the old engine only through 2026.
 - **`const` variables** - in the Roblox docs (`/docs/luau/variables`).
-- **Require aliases** such as `require("@Shared/Utils")`, from a `.config` ModuleScript - 2026-12-07 (5022154).
+- **Require aliases**, short names for long module paths - 2026-12-07 (5022154).
 - **Teleports testable in Studio** with `TeleportAsync` - 2026-11-05 (4977640).
 - **`CreateAssetAsync` and `CreateAssetVersionAsync`** for plugins, MCP and Open Cloud - December 2026 (5035325).
 - **Device Trust API** - 2026-10-27, Android and Web first (4961129). Other platforms report `Unknown`, so never treat `Unknown` as cheating.

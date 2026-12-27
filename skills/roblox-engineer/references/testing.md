@@ -17,12 +17,12 @@ if not TestService.Enabled then
 	return
 end
 
-local Wallet = require(ServerScriptService.Services.Wallet)
+local Wallet = require(ServerScriptService:WaitForChild("Wallet"))
 
 local suite = TestService:RegisterSuite("Wallet", { Tags = { "economy" }, TimeoutSec = 10 })
 
 suite:RegisterTest("rejects NaN", function(test)
-	local wallet = Wallet.new(100)
+	local wallet = Wallet.create(100)
 	test:Check(wallet:spend(0 / 0), false)
 	test:Check(wallet:getBalance(), 100, "balance must not change")
 end)
@@ -35,7 +35,7 @@ end
 
 `Check` records a failure and goes on. `Require` stops the test. Both compare actual with expected.
 
-Other tools: `StudioTestService` starts a server with up to 8 simulated clients and can disconnect them. `UserInputService:CreateVirtualInput()` simulates hardware input. `StudioDeviceSimulatorService` switches devices. Outside Studio, pure modules can run in the `luau` CLI, and Open Cloud Luau Execution runs tests in CI.
+Other tools: `StudioTestService` starts a server with up to 8 simulated clients and can disconnect them. `UserInputService:CreateVirtualInput()` simulates hardware input. `StudioDeviceSimulatorService` switches devices. Outside Studio, pure modules can run in the standalone Luau runtime, and Open Cloud Luau Execution runs tests in CI.
 
 ## What to cover
 

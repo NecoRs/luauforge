@@ -33,7 +33,7 @@ Do not impose a framework. A framework or an ECS earns its place with many entit
 
 Two modules that require each other mean the boundary is wrong: move the shared part out, or signal through an event.
 
-For long paths, `require("@Shared/Utils")` works through aliases in a `.config` ModuleScript placed in an ancestor folder.
+For long module paths, Roblox supports require aliases. Read the current Roblox docs for how to define them.
 
 ## Describe each file
 
@@ -61,7 +61,7 @@ Start with the simplest that works. This is Roblox's own guidance:
 | Every instance must be reviewed | Fully managed Rojo with CI. High upkeep; most teams do not need it |
 
 - Two-way tools must not manage the same folder: choose Script Sync or Rojo for it.
-- Rokit pins tool versions. StyLua formats, selene lints, luau-lsp gives types in the editor, Wally manages packages.
+- Pin tool and library versions, so that everyone on the team works with the same ones. StyLua formats, selene lints, and luau-lsp gives types in the editor.
 - Separate **experiences** for dev and production, not two places in one experience: data stores are shared inside an experience.
 - Check a tool's latest release before recommending it. For tests, see `testing.md`.
 

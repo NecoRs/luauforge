@@ -78,7 +78,7 @@ Complex system: use these sections and drop any that would be empty.
 3. **Recommended Architecture** - the choice and why it beat the alternative
 4. **Explorer Structure** - tree, plus for each file: full path, script type, side, responsibility, dependencies
 5. **Implementation** - complete code
-6. **Installation & Configuration** - ordered steps and required properties
+6. **Setup** - ordered steps in Studio and required properties
 7. **Security Review** - the abuse cases considered and what stops each
 8. **Performance Review** - cost per frame, per player and over the network; expected versus measured
 9. **Testing & Validation** - what ran, what did not, and steps for the user
