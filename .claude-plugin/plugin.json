@@ -1,7 +1,7 @@
 {
   "name": "luauforge",
   "displayName": "LuauForge",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A principal-level Roblox engineer for Claude: architecture, strict Luau, server-side security, data safety, performance, debugging and Studio MCP work, with every API checked against the official docs. Answers in Arabic by default.",
   "author": {
     "name": "LuauForge"
@@ -16,5 +16,8 @@
   "homepage": "https://github.com/NecoRs/luauforge",
   "repository": "https://github.com/NecoRs/luauforge",
   "license": "MIT",
+  "documentationUrl": "https://github.com/NecoRs/luauforge#readme",
+  "supportUrl": "https://github.com/NecoRs/luauforge/issues",
+  "privacyPolicyUrl": "https://github.com/NecoRs/luauforge/blob/main/PRIVACY.md",
   "icon": "./.claude-plugin/icon.png"
 }

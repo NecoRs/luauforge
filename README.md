@@ -39,6 +39,12 @@
 
 A Claude plugin with four skills for Roblox development: building systems, debugging, code review and platform updates. It checks engine APIs against the official `Roblox/creator-docs` repository, applies server-side security and data-safety rules, and reports honestly what was tested. It replies in the language you write in. No account or API key is needed. The plugin contains only text and images, and runs no programs of its own.
 
+## الخصوصية والدعم
+
+لا يجمع LuauForge أي بيانات ولا يرسلها إلى ناشره. التفاصيل في [سياسة الخصوصية](PRIVACY.md). LuauForge collects no data: see the [privacy policy](PRIVACY.md).
+
+للمشاكل والأسئلة والبلاغات الأمنية: [GitHub Issues](https://github.com/NecoRs/luauforge/issues). لا تكتب في البلاغ كلمات مرور أو مفاتيح API.
+
 ## الرخصة
 
 MIT. النص في ملف `LICENSE`. هذه الإضافة مستقلة وليست تابعة لـ Roblox Corporation. LuauForge is not affiliated with Roblox Corporation.
