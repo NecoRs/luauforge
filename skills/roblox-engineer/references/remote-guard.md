@@ -1,3 +1,10 @@
+# RemoteGuard
+
+A small ModuleScript for payload validation and per-player rate limiting. Use it in a project that has no equivalent, instead of writing a new one. Create it in `ServerScriptService` as a ModuleScript named `RemoteGuard`. It has no dependencies.
+
+It covers the first four checks in `security.md` (rate, type, finite, bounds). Permission, state, distance and cooldown depend on the game, so write those in the handler.
+
+```lua
 --!strict
 -- RemoteGuard: payload validation and per-player rate limiting for remotes.
 -- Place in ServerScriptService (ModuleScript). No dependencies.
@@ -93,3 +100,4 @@ function RemoteGuard.newLimiter(capacity: number, windowSeconds: number, clock: 
 end
 
 return RemoteGuard
+```

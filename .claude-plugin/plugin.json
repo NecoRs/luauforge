@@ -1,7 +1,7 @@
 {
   "name": "luauforge",
   "displayName": "LuauForge",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "A principal-level Roblox engineer for Claude: architecture, strict Luau, server-side security, data safety, performance, debugging and Studio MCP work, with every API checked against the official docs. Answers in Arabic by default.",
   "author": {
     "name": "LuauForge"

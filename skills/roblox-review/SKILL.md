@@ -13,7 +13,7 @@ Find what will hurt the live game, prove it, and rank it. Reply in the user's la
 2. **Attack it.** For each entry point, write down what an exploiter sends: wrong type, NaN, negative, another player's item, from across the map, 500 times a second, two at once. Follow the value to where it is used.
 3. **Break it without malice**: player leaves mid-yield, respawns mid-action, data store fails, server shuts down, two players act in the same frame.
 4. **Cost it**: work per frame and per player, network traffic, what grows over days.
-5. **Check the APIs.** With the `roblox-engineer` skill available, run its `scripts/roblox_api.py --scan <folder>`. Otherwise check in the docs.
+5. **Check the APIs.** List every service member and `Enum` item the code uses, and check each one in the official docs: `https://create.roblox.com/docs/reference/engine/classes/<Class>.md`. Say which ones you could not check.
 6. **Drop what you cannot support.** Each finding needs a concrete path from input to damage. Style preferences are not findings.
 
 ## Severity

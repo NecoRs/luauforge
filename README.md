@@ -25,8 +25,8 @@
 
 ## ما بداخلها أيضًا
 
-- `scripts/roblox_api.py`: يتأكد من أن الـ API موجود وغير مهمل، ويفحص مجلد سكربتات كاملًا بخيار `--scan`. يحتاج Python 3 واتصالًا بـ `raw.githubusercontent.com`.
-- `assets/RemoteGuard.luau`: وحدة جاهزة للتحقق من بيانات الـ Remotes وتحديد معدل الطلبات.
+- RemoteGuard: كود جاهز للتحقق من بيانات الـ Remotes وتحديد معدل الطلبات، في `references/remote-guard.md`.
+- خطوات التحقق من كل API في صفحات Roblox الرسمية قبل استخدامه.
 - مراجع مختصرة: الأمان، والبيانات والاقتصاد، وServer Authority، والأداء، والبنية، والاختبار، وStudio MCP، وحالة الـ APIs.
 
 ## الربط مع Roblox Studio
@@ -35,15 +35,9 @@
 
 بدون هذا الربط تعمل الإضافة بشكل طبيعي، ويعطيك Claude الأكواد وخطوات التركيب اليدوي.
 
-## الاختبار
-
-```bash
-luau tests/RemoteGuard.spec.luau
-```
-
 ## In English
 
-A Claude plugin with four skills for Roblox development: building systems, debugging, code review and platform updates. It checks engine APIs against the official `Roblox/creator-docs` repository, applies server-side security and data-safety rules, and reports honestly what was tested. It replies in the language you write in. No account or API key is needed.
+A Claude plugin with four skills for Roblox development: building systems, debugging, code review and platform updates. It checks engine APIs against the official `Roblox/creator-docs` repository, applies server-side security and data-safety rules, and reports honestly what was tested. It replies in the language you write in. No account or API key is needed. The plugin contains only text and images, and runs no programs of its own.
 
 ## الرخصة
 

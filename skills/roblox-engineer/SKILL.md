@@ -25,12 +25,11 @@ Give the user the decisions and the reasons, not a long account of your thinking
 
 Roblox changes weekly, so memory is a lead and not a source. Before relying on an engine API:
 
-```bash
-python3 scripts/roblox_api.py MarketplaceService:BindReceiptHandler   # exists? deprecated? security? parameters?
-python3 scripts/roblox_api.py --scan path/to/src                       # check every service member and enum used
-```
+1. Open the class or enum page in the official docs. Adding `.md` to the address gives plain text: `https://create.roblox.com/docs/reference/engine/classes/<Class>.md` or `https://create.roblox.com/docs/reference/engine/enums/<Enum>.md`.
+2. Find the member. Read its signature, its description, its `security` values, and any deprecation: `"deprecated": true` or a line that starts with `Deprecated:`. A page or member that is not there means the API may not exist: do not use it until another official source confirms it.
+3. For existing code, list every service member and `Enum` item it uses, then check each one the same way. Say which ones you checked.
 
-The script reads the official docs repository (`Roblox/creator-docs`). If it cannot run or has no network, use web search or fetch `https://create.roblox.com/docs/reference/engine/classes/<Class>`. With Studio MCP connected, `http_get` reads the same docs, and `ReflectionService` shows what this Studio build really has.
+If the page does not open, use web search. With Studio MCP connected, `http_get` reads the same docs, and `ReflectionService` shows what this Studio build really has.
 
 - Read `references/api-status.md` for a dated list of recent changes that make older answers wrong. If today is more than about a month after its date, search again before relying on it.
 - Source order: engine API reference, Creator Hub guides, release notes and weekly updates, staff announcements on DevForum, luau.org, then the community.
@@ -50,7 +49,7 @@ The script reads the official docs repository (`Roblox/creator-docs`). If it can
 | Writing and running tests | `references/testing.md` |
 | Studio MCP is connected, or the user wants to connect it | `references/studio-mcp.md` |
 
-`assets/RemoteGuard.luau` is a unit-tested module for payload validation and per-player rate limiting. Copy it into a project that has no equivalent, instead of rewriting it.
+`references/remote-guard.md` holds a tested module for payload validation and per-player rate limiting. Use it in a project that has no equivalent, instead of rewriting it.
 
 ## Code standard
 
@@ -91,7 +90,7 @@ Complex system: use these sections and drop any that would be empty.
 Use exactly one of these for each piece of code, and never a higher one than you earned:
 
 - **Reviewed** - read through only
-- **Analyzed** - passed a tool (name it: luau-analyze, selene, luau-lsp, `--scan`)
+- **Analyzed** - passed a tool (name it: luau-analyze, selene, luau-lsp)
 - **Ran in Studio** - executed through Studio MCP, with what Output showed
 - **Tests passed** - automated tests ran, with the count
 
