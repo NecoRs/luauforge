@@ -1,0 +1,13 @@
+{
+  "name": "luauforge",
+  "owner": {
+    "name": "LuauForge"
+  },
+  "description": "The LuauForge plugin for Roblox development with Claude.",
+  "plugins": [
+    {
+      "name": "luauforge",
+      "source": "./"
+    }
+  ]
+}
